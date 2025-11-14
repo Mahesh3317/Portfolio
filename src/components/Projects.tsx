@@ -58,6 +58,32 @@ const Projects: React.FC = () => {
       icon: <Database className="w-8 h-8" />,
       gradient: "from-green-600 to-blue-600"
     },
+    {
+  id: 3,
+  title: "CRM Support & Enhancement System",
+  description: "CRM support, workflow automation, and system enhancement project",
+  longDescription:
+    "A comprehensive CRM support and enhancement system built for Central Chinmaya Mission, focusing on Veeva CRM, Salesforce CRM, and Zoho CRM. The project involved end-user support, workflow automation using Deluge scripting, CRM training documentation, UI improvements, and integration with internal applications using REST APIs.",
+  technologies: [
+    "Veeva CRM",
+    "Salesforce CRM",
+    "Zoho CRM",
+    "Deluge",
+    "React.js",
+    "REST APIs"
+  ],
+  features: [
+    "End-user support for Veeva & Salesforce CRM",
+    "CRM training and documentation",
+    "Automated workflows using Zoho Deluge",
+    "REST API-based CRM integration",
+    "Dashboard and UI improvements",
+    "Process optimization and issue resolution"
+  ],
+  icon: <Database className="w-8 h-8" />,
+  gradient: "from-blue-600 to-purple-600"
+},
+
    
   ];
 

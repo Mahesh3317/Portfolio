@@ -123,9 +123,15 @@ const About: React.FC = () => {
               transition={{ duration: 0.8, delay: 0.5 }}
               className="text-lg text-gray-300 leading-relaxed"
             >
-              Proven ability to collaborate in <span className="text-yellow-400 font-semibold">Agile teams</span>, 
-              contribute to enterprise-level solutions, and ensure exceptional user experiences through 
-              clean UI and performance optimization.
+              Proven ability to collaborate in
+              <span className="text-yellow-400 font-semibold"> Agile teams</span>,
+                contribute to enterprise-level solutions, and deliver clean UI and optimized performance for better user experiences.
+                Hands-on experience with
+              <span className="text-blue-400 font-semibold"> Veeva CRM</span>,
+              <span className="text-blue-400 font-semibold"> Zoho Creator</span>,
+              <span className="text-blue-400 font-semibold"> Zoho CRM (Deluge scripting)</span> and
+              <span className="text-blue-400 font-semibold"> WATI WhatsApp Chatbot configuration</span>,
+                supporting automation, documentation, and end-user enablement across internal systems.
             </motion.p>
 
             {/* Stats */}

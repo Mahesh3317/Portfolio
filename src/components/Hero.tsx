@@ -69,7 +69,7 @@ const Hero: React.FC = () => {
           variants={itemVariants}
           className="text-2xl md:text-3xl text-gray-300 mb-6 font-light"
         >
-          Junior Software Developer
+          Full Stack Developer
         </motion.h2>
 
         {/* Location and Contact Info */}
